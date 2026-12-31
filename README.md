@@ -1,102 +1,178 @@
-<h1 align="center">Hey, I'm Gauri 👋</h1>
+# Hi, I'm Gauri Kansal 👋
+
+### Software Engineer | Java & Spring Boot | AI Engineering | Backend Systems
+
+I'm a Computer Science engineering student graduating in 2027, interested in building reliable backend systems, intelligent applications, and practical AI-powered products.
+
+My work spans Java, Spring Boot, REST APIs, React, Python, machine learning, and AI integrations. I enjoy working across the engineering lifecycle — from designing application architecture and implementing APIs to database management, security, testing, and deployment.
+
+Currently focused on **Java backend engineering, system design, and agentic AI**.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+AI+agents+with+Java+%26+Python;Deployed+ML+on+real+hydrology+data;Open+to+remote+%26+on-site+roles" alt="Typing SVG" />
-</p>
-
-Final-year CS engineering student who'd rather ship something real than collect another certificate. I build backend systems and AI agents in Java and Python, and I just spent a summer proving a machine learning model on actual government hydrology data — not a Kaggle dataset.
-
-Right now I'm deep in two things: getting genuinely good at Java/Spring Boot + agentic AI, and grinding DSA the honest way (not just pattern-memorizing).
-
-I'm looking for **remote roles, on-site roles, freelance backend/AI work, or an internship** — I can relocate if the role's right, and I can build things that matter. If that's you, scroll to the bottom.
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GauriKansal6533&color=blue&style=flat" alt="Profile Views" />
-</p>
-
----
-
-## What I actually work with
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,react,nodejs,express,mongodb,git,github,docker,vscode,cpp" />
-</p>
-
-**Backend:** Java, Spring Boot, REST APIs
-**AI/Agentic systems:** Python, LangGraph, LangChain4j, Spring AI, prompt-driven pipelines
-**ML:** scikit-learn, pandas, NumPy — regression models, feature engineering, evaluation
-**DSA:** Java, working through Striver's SDE Sheet — arrays, trees, graphs, and building back up the gaps honestly
-**Tools:** Git, GitHub, Docker, VS Code
-
-I'm not going to list every framework I've touched once. If it's not here, I'm not claiming it.
-
----
-
-## Projects worth your time
-
-### 🌊 Groundwater Level Prediction — NIH Roorkee ML Internship
-![Deployed](https://img.shields.io/badge/status-live-brightgreen)
-
-Built a Random Forest regression model predicting groundwater levels across 74 wells in the Pennar Basin, using 32 years of seasonal hydrology data — for the National Institute of Hydrology. Took it from a notebook to a live, deployed site.
-
-**Why it matters:** this wasn't a tutorial project — it's real data, a real institution, and a model that had to actually hold up.
-
-🔗 [Live site](https://gaurikansal6533.github.io/groundwater-prediction) · [Repo](#)
-
-### 🔧 Self-Healing Autonomous DevOps Agent
-![In Progress](https://img.shields.io/badge/status-in_progress-yellow)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
-
-A Spring Boot service that listens to GitHub webhooks, spins up Docker containers to run tests automatically, and — this is the part I'm building now — uses a Python/LangGraph diagnosis layer to reason about failures instead of just reporting them.
-
-**Why it matters:** most "AI agent" projects are a wrapper around an API call. This one has to actually make infra decisions.
-
-🔗 Repo + demo coming soon — check back or ask me directly
-
-*I'm intentionally not padding this list with old bootcamp clones. What's here is what I'll actually defend in an interview.*
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GauriKansal6533&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauriKansal6533&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GauriKansal6533&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/GauriKansal6533">
+    <img src="https://komarev.com/ghpvc/?username=GauriKansal6533&label=Profile%20Views&color=2563eb&style=flat" alt="Profile views"/>
+  </a>
+  <a href="https://www.linkedin.com/in/gaurikansal6533/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/GauriKansal6533/">
+    <img src="https://img.shields.io/badge/LeetCode-150%2B%20Problems-FFA116?logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
 </p>
 
 ---
 
-## What's next
+## 🚀 Featured Projects
 
-- Finishing the DevOps agent and deploying it end-to-end
-- Building out 3 more portfolio-grade projects (distributed systems + AI, not more CRUD apps)
-- Getting DSA to a level I trust under pressure, not just on paper
-- Open to contributing to open-source AI infra projects (LangChain4j / Spring AI ecosystem)
+### 1. VanguardHR — AI-Powered Recruitment Platform
+
+**Java 21 · Spring Boot · React · PostgreSQL · Gemini AI · Docker**
+
+A full-stack, multi-tenant recruitment workspace designed to streamline candidate screening, evaluation, and hiring workflows.
+
+**What I've built:**
+- JWT authentication and organization-level tenant isolation.
+- Resume ingestion with individual PDF and bulk ZIP uploads.
+- Weighted candidate matching using text similarity and skill coverage.
+- AI-generated interview questions and resume insights.
+- Asynchronous background processing and real-time SSE notifications.
+- Recruitment pipeline, candidate comparison, and analytics.
+- Blind recruitment mode and resume prompt-injection detection.
+
+**Engineering focus:** Backend architecture, multi-tenancy, security, AI integration, asynchronous processing, and deployment.
+
+🔗 **[Live Application](https://vanguard-hr-f25u.vercel.app)** · **[Source Code](https://github.com/GauriKansal6533/VanguardHR)**
 
 ---
 
-## Talk to me
+### 2. Groundwater Level Prediction — Machine Learning Internship
 
-I reply fast and I don't ghost. If you're hiring or have freelance work that fits what's above:
+**Python · Pandas · NumPy · Scikit-learn · Random Forest**
 
-- 📧 Email: **[rkgauri369@gmail.com]**
-- 💼 LinkedIn: **[https://www.linkedin.com/in/gaurikansal6533/]**
-- 🧩 LeetCode: **[https://leetcode.com/u/GauriKansal6533/]**
-  
+Worked on a machine learning project during my internship at the National Institute of Hydrology (NIH), Roorkee.
 
+**Work included:**
+- Analyzing historical rainfall and groundwater data.
+- Engineering temporal and seasonal features.
+- Developing Random Forest-based groundwater-level predictions across 50+ wells.
+- Investigating data leakage and improving the temporal validation pipeline.
 
+🔗 **[Live Project](https://gaurikansal6533.github.io/groundwater-prediction)**
+
+---
+
+### 3. Self-Healing Autonomous DevOps Agent — In Progress
+
+**Java · Spring Boot · Docker · Python · LangGraph**
+
+Building an autonomous developer workflow that aims to diagnose and respond to software build and test failures.
+
+**Planned capabilities:**
+- Receive GitHub webhook events.
+- Execute automated tests inside Docker containers.
+- Capture and analyze test failures.
+- Use a Python/LangGraph diagnosis layer to reason about failures.
+- Explore automated recovery and remediation workflows.
+
+**Status:** In development.
+
+---
+
+## 💻 Technical Skills
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,cpp" alt="Java, Python, JavaScript, C++"/>
+</p>
+
+### Backend & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Spring Boot, Node.js, Express"/>
+</p>
+
+Java · Spring Boot · Spring Security · REST APIs · JWT · Hibernate/JPA
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="React, Vite, HTML, CSS"/>
+</p>
+
+React · JavaScript · HTML · CSS
+
+### AI & Machine Learning
+
+Python · Scikit-learn · Pandas · NumPy · Spring AI · LangGraph · LangChain4j · Google Gemini
+
+### Databases & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,git,github,docker,vscode" alt="PostgreSQL, MongoDB, Git, GitHub, Docker, VS Code"/>
+</p>
+
+PostgreSQL · MongoDB · Git · GitHub · Docker · Maven
+
+---
+
+## 🧠 Problem Solving
+
+- Solved 150+ problems on LeetCode.
+- Practising Data Structures and Algorithms using Java.
+- Working on strengthening problem-solving, complexity analysis, and coding interview fundamentals.
+
+🔗 [My LeetCode Profile](https://leetcode.com/u/GauriKansal6533/)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GauriKansal6533&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauriKansal6533&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=GauriKansal6533&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+---
+
+## 🎯 Currently Focused On
+
+- Building production-oriented Java and Spring Boot applications.
+- Improving backend architecture, API design, and system design skills.
+- Exploring agentic AI and practical AI integrations.
+- Strengthening DSA and problem-solving in Java.
+- Contributing to meaningful open-source projects.
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in opportunities involving:
+
+- Java Backend Development
+- Spring Boot & REST API Engineering
+- Full-Stack Development
+- AI Engineering & Automation
+- Backend and Systems Engineering
+
+**Graduation:** 2027  
+**Availability:** January 2027  
+**Location:** India · Open to remote opportunities and relocation.
+
+<p>
+  <a href="mailto:rkgauri369@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/gaurikansal6533/">
+    <img src="https://img.shields.io/badge/LinkedIn-Gauri%20Kansal-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/GauriKansal6533">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GauriKansal6533/GauriKansal6533/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GauriKansal6533/GauriKansal6533/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/GauriKansal6533/GauriKansal6533/output/github-snake.svg" />
-  </picture>
+  <i>Building, learning, and turning engineering ideas into working software.</i>
 </p>
